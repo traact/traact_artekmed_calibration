@@ -1,0 +1,8 @@
+build/
+cmake-build-debug/
+cmake-build-release/
+cmake-build-relwithdebinfo/
+.idea
+CMakeUserPresets.json
+deploy/direct_deploy
+conanrun*.sh
