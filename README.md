@@ -1,10 +1,11 @@
 Test apps that include many components and generate dataflows
 
 # Install
+```
 conan export . --user traact --channel latest
 cd deploy
 conan install . --build missing --build outdated -s build_type=Release --deployer=relocatable_app.py
-
+```
 copy imgui.ini into you execution directory
 
 # ICP Registration
